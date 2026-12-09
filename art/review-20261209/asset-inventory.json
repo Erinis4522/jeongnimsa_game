@@ -1,0 +1,938 @@
+[
+  {
+    "group": "화면",
+    "id": "screen/start",
+    "desc": "시작 화면 배경. 왼쪽 절반에 제목이 올라가니 탑은 오른쪽에",
+    "w": 1920,
+    "h": 1080,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "화면",
+    "id": "screen/result",
+    "desc": "결과 화면 메달(점수 옆 장식)",
+    "w": 640,
+    "h": 640,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "화면",
+    "id": "background/animal_friends",
+    "desc": "동물 친구들 놀이 배경(쥐잡기·탑 쌓기·결과). 위쪽 30%만 하늘, 나머지는 땅(구멍이 놓임)",
+    "w": 1920,
+    "h": 1080,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "화면",
+    "id": "background/colorful_festival",
+    "desc": "알록달록 축제 놀이 배경(쥐잡기·탑 쌓기·결과). 위쪽 30%만 하늘, 나머지는 땅(구멍이 놓임)",
+    "w": 1920,
+    "h": 1080,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "화면",
+    "id": "background/moonlight",
+    "desc": "달빛 정림사지 놀이 배경(쥐잡기·탑 쌓기·결과). 위쪽 30%만 하늘, 나머지는 땅(구멍이 놓임)",
+    "w": 1920,
+    "h": 1080,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "선택지 그림",
+    "id": "option/gameType_mice",
+    "desc": "게임 종류: 쥐잡기",
+    "w": 640,
+    "h": 480,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "선택지 그림",
+    "id": "option/gameType_tower",
+    "desc": "게임 종류: 탑 쌓기",
+    "w": 640,
+    "h": 480,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "선택지 그림",
+    "id": "option/gameType_spot_difference",
+    "desc": "게임 종류: 틀린그림찾기",
+    "w": 640,
+    "h": 480,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "선택지 그림",
+    "id": "option/theme_animal_friends",
+    "desc": "테마: 동물 친구들",
+    "w": 640,
+    "h": 480,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "선택지 그림",
+    "id": "option/theme_colorful_festival",
+    "desc": "테마: 알록달록 축제",
+    "w": 640,
+    "h": 480,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "선택지 그림",
+    "id": "option/theme_moonlight",
+    "desc": "테마: 달빛 정림사지",
+    "w": 640,
+    "h": 480,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "선택지 그림",
+    "id": "option/difficulty_easy",
+    "desc": "난이도: 쉬움",
+    "w": 640,
+    "h": 480,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "선택지 그림",
+    "id": "option/difficulty_normal",
+    "desc": "난이도: 보통",
+    "w": 640,
+    "h": 480,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "선택지 그림",
+    "id": "option/difficulty_hard",
+    "desc": "난이도: 어려움",
+    "w": 640,
+    "h": 480,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "선택지 그림",
+    "id": "option/durationSec_30",
+    "desc": "시간: 30초",
+    "w": 640,
+    "h": 480,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "선택지 그림",
+    "id": "option/durationSec_45",
+    "desc": "시간: 45초",
+    "w": 640,
+    "h": 480,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "선택지 그림",
+    "id": "option/durationSec_60",
+    "desc": "시간: 60초",
+    "w": 640,
+    "h": 480,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "안내 친구",
+    "id": "guide/animal_friends",
+    "desc": "동물 친구들 안내 친구",
+    "w": 400,
+    "h": 480,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "안내 친구",
+    "id": "guide/colorful_festival",
+    "desc": "알록달록 축제 안내 친구",
+    "w": 400,
+    "h": 480,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "안내 친구",
+    "id": "guide/moonlight",
+    "desc": "달빛 정림사지 안내 친구",
+    "w": 400,
+    "h": 480,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "쥐잡기",
+    "id": "mice/mouse_animal_friends_idle",
+    "desc": "동물 친구들 쥐: 나왔을 때",
+    "w": 512,
+    "h": 512,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "쥐잡기",
+    "id": "mice/mouse_animal_friends_caught",
+    "desc": "동물 친구들 쥐: 잡혔을 때",
+    "w": 512,
+    "h": 512,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "쥐잡기",
+    "id": "mice/hole_animal_friends",
+    "desc": "동물 친구들 구멍",
+    "w": 480,
+    "h": 180,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "쥐잡기",
+    "id": "mice/mouse_colorful_festival_idle",
+    "desc": "알록달록 축제 쥐: 나왔을 때",
+    "w": 512,
+    "h": 512,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "쥐잡기",
+    "id": "mice/mouse_colorful_festival_caught",
+    "desc": "알록달록 축제 쥐: 잡혔을 때",
+    "w": 512,
+    "h": 512,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "쥐잡기",
+    "id": "mice/hole_colorful_festival",
+    "desc": "알록달록 축제 구멍",
+    "w": 480,
+    "h": 180,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "쥐잡기",
+    "id": "mice/mouse_moonlight_idle",
+    "desc": "달빛 정림사지 쥐: 나왔을 때",
+    "w": 512,
+    "h": 512,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "쥐잡기",
+    "id": "mice/mouse_moonlight_caught",
+    "desc": "달빛 정림사지 쥐: 잡혔을 때",
+    "w": 512,
+    "h": 512,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "쥐잡기",
+    "id": "mice/hole_moonlight",
+    "desc": "달빛 정림사지 구멍",
+    "w": 480,
+    "h": 180,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "탑 쌓기",
+    "id": "tower/base",
+    "desc": "기단",
+    "w": 640,
+    "h": 140,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "탑 쌓기",
+    "id": "tower/floor_1",
+    "desc": "1층(여백 없이 좌우를 꽉 채우기)",
+    "w": 600,
+    "h": 240,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "탑 쌓기",
+    "id": "tower/floor_2",
+    "desc": "2층(여백 없이 좌우를 꽉 채우기)",
+    "w": 540,
+    "h": 148,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "탑 쌓기",
+    "id": "tower/floor_3",
+    "desc": "3층(여백 없이 좌우를 꽉 채우기)",
+    "w": 480,
+    "h": 136,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "탑 쌓기",
+    "id": "tower/floor_4",
+    "desc": "4층(여백 없이 좌우를 꽉 채우기)",
+    "w": 420,
+    "h": 124,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "탑 쌓기",
+    "id": "tower/floor_5",
+    "desc": "5층(여백 없이 좌우를 꽉 채우기)",
+    "w": 370,
+    "h": 156,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "탑 쌓기",
+    "id": "tower/deco_animal_friends",
+    "desc": "동물 친구들 탑 옆 장식",
+    "w": 640,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "탑 쌓기",
+    "id": "tower/deco_colorful_festival",
+    "desc": "알록달록 축제 탑 옆 장식",
+    "w": 640,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "탑 쌓기",
+    "id": "tower/deco_moonlight",
+    "desc": "달빛 정림사지 탑 옆 장식",
+    "w": 640,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "효과",
+    "id": "effect/success",
+    "desc": "성공했을 때",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "효과",
+    "id": "effect/fail",
+    "desc": "빗나갔을 때",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "효과",
+    "id": "effect/complete",
+    "desc": "탑 완성·장면 완성",
+    "w": 800,
+    "h": 600,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 장면",
+    "id": "spot/scene_animal_friends_1",
+    "desc": "동물 친구들 장면 1의 바탕(소품 없이)",
+    "w": 1200,
+    "h": 1200,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 장면",
+    "id": "spot/scene_animal_friends_2",
+    "desc": "동물 친구들 장면 2의 바탕(소품 없이)",
+    "w": 1200,
+    "h": 1200,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 장면",
+    "id": "spot/scene_animal_friends_3",
+    "desc": "동물 친구들 장면 3의 바탕(소품 없이)",
+    "w": 1200,
+    "h": 1200,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 장면",
+    "id": "spot/scene_colorful_festival_1",
+    "desc": "알록달록 축제 장면 1의 바탕(소품 없이)",
+    "w": 1200,
+    "h": 1200,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 장면",
+    "id": "spot/scene_colorful_festival_2",
+    "desc": "알록달록 축제 장면 2의 바탕(소품 없이)",
+    "w": 1200,
+    "h": 1200,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 장면",
+    "id": "spot/scene_colorful_festival_3",
+    "desc": "알록달록 축제 장면 3의 바탕(소품 없이)",
+    "w": 1200,
+    "h": 1200,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 장면",
+    "id": "spot/scene_moonlight_1",
+    "desc": "달빛 정림사지 장면 1의 바탕(소품 없이)",
+    "w": 1200,
+    "h": 1200,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 장면",
+    "id": "spot/scene_moonlight_2",
+    "desc": "달빛 정림사지 장면 2의 바탕(소품 없이)",
+    "w": 1200,
+    "h": 1200,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 장면",
+    "id": "spot/scene_moonlight_3",
+    "desc": "달빛 정림사지 장면 3의 바탕(소품 없이)",
+    "w": 1200,
+    "h": 1200,
+    "alpha": false,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/cat_a",
+    "desc": "고양이: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/cat_b",
+    "desc": "고양이: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/rabbit_a",
+    "desc": "토끼: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/rabbit_b",
+    "desc": "토끼: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/basket_a",
+    "desc": "바구니: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/basket_b",
+    "desc": "바구니: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/bird_a",
+    "desc": "새: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/bird_b",
+    "desc": "새: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/duck_a",
+    "desc": "오리: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/duck_b",
+    "desc": "오리: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/carrot_a",
+    "desc": "당근: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/carrot_b",
+    "desc": "당근: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/paw_a",
+    "desc": "발자국: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/paw_b",
+    "desc": "발자국: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/apple_a",
+    "desc": "사과: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/apple_b",
+    "desc": "사과: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/butterfly_a",
+    "desc": "나비: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/butterfly_b",
+    "desc": "나비: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/flag_a",
+    "desc": "깃발: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/flag_b",
+    "desc": "깃발: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/flowerpot_a",
+    "desc": "꽃 화분: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/flowerpot_b",
+    "desc": "꽃 화분: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/drum_a",
+    "desc": "북: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/drum_b",
+    "desc": "북: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/kite_a",
+    "desc": "연: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/kite_b",
+    "desc": "연: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/ornament_a",
+    "desc": "매단 장식: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/ornament_b",
+    "desc": "매단 장식: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/hat_a",
+    "desc": "깃털 모자: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/hat_b",
+    "desc": "깃털 모자: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/flower_a",
+    "desc": "꽃: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/flower_b",
+    "desc": "꽃: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/ribbon_a",
+    "desc": "리본: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/ribbon_b",
+    "desc": "리본: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/gem_a",
+    "desc": "반짝이 장식: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/gem_b",
+    "desc": "반짝이 장식: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/moon_a",
+    "desc": "달: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/moon_b",
+    "desc": "달: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/stone_lantern_a",
+    "desc": "석등: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/stone_lantern_b",
+    "desc": "석등: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/lamp_a",
+    "desc": "등불 기둥: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/lamp_b",
+    "desc": "등불 기둥: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/cloud_a",
+    "desc": "구름: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/cloud_b",
+    "desc": "구름: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/owl_a",
+    "desc": "부엉이: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/owl_b",
+    "desc": "부엉이: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/lotus_a",
+    "desc": "연꽃등: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/lotus_b",
+    "desc": "연꽃등: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/star_a",
+    "desc": "별: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/star_b",
+    "desc": "별: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/firefly_a",
+    "desc": "반딧불이: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/firefly_b",
+    "desc": "반딧불이: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/candle_a",
+    "desc": "작은 등불: 원래 모양",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  },
+  {
+    "group": "틀린그림찾기 소품",
+    "id": "prop/candle_b",
+    "desc": "작은 등불: 바뀐 모양(색 말고 모양이 다르게)",
+    "w": 400,
+    "h": 400,
+    "alpha": true,
+    "exists": false
+  }
+]

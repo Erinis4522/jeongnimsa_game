@@ -1,0 +1,50 @@
+[
+  {
+    "id": "start-v1",
+    "slot": "screen/start",
+    "prompt_id": "5dc5e94d-8f01-4ce1-a6c7-9ec84abdfa8b",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\art-review\\start-v1.png",
+    "comfy_output": {
+      "filename": "start-v1_00001_.png",
+      "subfolder": "jeongnimsa_review_20261209",
+      "type": "output"
+    }
+  },
+  {
+    "id": "animal-friends-v1",
+    "slot": "background/animal_friends",
+    "prompt_id": "8d9e7000-160d-44ea-b88d-34f4df28ab90",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\art-review\\animal-friends-v1.png",
+    "comfy_output": {
+      "filename": "animal-friends-v1_00001_.png",
+      "subfolder": "jeongnimsa_review_20261209",
+      "type": "output"
+    }
+  },
+  {
+    "id": "colorful-festival-v1",
+    "slot": "background/colorful_festival",
+    "prompt_id": "11ab925a-d2b2-413a-bb60-1abb34e2e030",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\art-review\\colorful-festival-v1.png",
+    "comfy_output": {
+      "filename": "colorful-festival-v1_00001_.png",
+      "subfolder": "jeongnimsa_review_20261209",
+      "type": "output"
+    }
+  },
+  {
+    "id": "moonlight-v1",
+    "slot": "background/moonlight",
+    "prompt_id": "9ca8c62d-e94e-4ee9-ac37-bb173fa870f5",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\art-review\\moonlight-v1.png",
+    "comfy_output": {
+      "filename": "moonlight-v1_00001_.png",
+      "subfolder": "jeongnimsa_review_20261209",
+      "type": "output"
+    }
+  }
+]

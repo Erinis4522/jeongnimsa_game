@@ -1,0 +1,290 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_73d58bb6795e4e5a9108e9e19e2aa9dd.png"
+    }
+  },
+  "2": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "1",
+        0
+      ],
+      "alpha": [
+        "1",
+        1
+      ]
+    }
+  },
+  "3": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "2",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 400,
+      "height": 400,
+      "crop": "disabled"
+    }
+  },
+  "4": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 0.0,
+      "width": 400,
+      "height": 480
+    }
+  },
+  "5": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 1.0,
+      "width": 400,
+      "height": 480
+    }
+  },
+  "7": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "5",
+        0
+      ],
+      "alpha": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "7",
+        0
+      ],
+      "source": [
+        "3",
+        0
+      ],
+      "x": 0,
+      "y": 40,
+      "resize_source": false
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "8",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_ready/guide/animal_friends"
+    }
+  },
+  "10": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_6081c3055cde4a37ab61f3a7bd5d7412.png"
+    }
+  },
+  "11": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "10",
+        0
+      ],
+      "alpha": [
+        "10",
+        1
+      ]
+    }
+  },
+  "12": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "11",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 400,
+      "height": 400,
+      "crop": "disabled"
+    }
+  },
+  "13": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 0.0,
+      "width": 400,
+      "height": 480
+    }
+  },
+  "14": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "13",
+        0
+      ]
+    }
+  },
+  "15": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 1.0,
+      "width": 400,
+      "height": 480
+    }
+  },
+  "16": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "14",
+        0
+      ],
+      "alpha": [
+        "15",
+        0
+      ]
+    }
+  },
+  "17": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "16",
+        0
+      ],
+      "source": [
+        "12",
+        0
+      ],
+      "x": 0,
+      "y": 40,
+      "resize_source": false
+    }
+  },
+  "18": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "17",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_ready/guide/colorful_festival"
+    }
+  },
+  "19": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_497592444bd04bf09ea3b0540af92bb2.png"
+    }
+  },
+  "20": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "19",
+        0
+      ],
+      "alpha": [
+        "19",
+        1
+      ]
+    }
+  },
+  "21": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "20",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 400,
+      "height": 400,
+      "crop": "disabled"
+    }
+  },
+  "22": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 0.0,
+      "width": 400,
+      "height": 480
+    }
+  },
+  "23": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "22",
+        0
+      ]
+    }
+  },
+  "24": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 1.0,
+      "width": 400,
+      "height": 480
+    }
+  },
+  "25": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "23",
+        0
+      ],
+      "alpha": [
+        "24",
+        0
+      ]
+    }
+  },
+  "26": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "25",
+        0
+      ],
+      "source": [
+        "21",
+        0
+      ],
+      "x": 0,
+      "y": 40,
+      "resize_source": false
+    }
+  },
+  "27": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "26",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_ready/guide/moonlight"
+    }
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "status": "passed",
+  "scenes": [
+    {
+      "scene": "animal_friends_1",
+      "outsideChangedPixels": 0,
+      "regions": [
+        {
+          "label": "고양이 목도리",
+          "visiblyChangedPixels": 3571
+        },
+        {
+          "label": "토끼 귀",
+          "visiblyChangedPixels": 3695
+        },
+        {
+          "label": "바구니 과일",
+          "visiblyChangedPixels": 6164
+        },
+        {
+          "label": "파랑새",
+          "visiblyChangedPixels": 3920
+        },
+        {
+          "label": "나비",
+          "visiblyChangedPixels": 3275
+        }
+      ]
+    },
+    {
+      "scene": "animal_friends_2",
+      "outsideChangedPixels": 0,
+      "regions": [
+        {
+          "label": "고양이 목도리",
+          "visiblyChangedPixels": 2947
+        },
+        {
+          "label": "토끼 귀",
+          "visiblyChangedPixels": 4383
+        },
+        {
+          "label": "바구니 과일",
+          "visiblyChangedPixels": 7073
+        },
+        {
+          "label": "파랑새",
+          "visiblyChangedPixels": 5200
+        },
+        {
+          "label": "나비",
+          "visiblyChangedPixels": 2000
+        }
+      ]
+    },
+    {
+      "scene": "animal_friends_3",
+      "outsideChangedPixels": 0,
+      "regions": [
+        {
+          "label": "고양이 목도리",
+          "visiblyChangedPixels": 5997
+        },
+        {
+          "label": "토끼 귀",
+          "visiblyChangedPixels": 5154
+        },
+        {
+          "label": "바구니 과일",
+          "visiblyChangedPixels": 9469
+        },
+        {
+          "label": "파랑새",
+          "visiblyChangedPixels": 4548
+        },
+        {
+          "label": "나비",
+          "visiblyChangedPixels": 1685
+        }
+      ]
+    },
+    {
+      "scene": "colorful_festival_1",
+      "outsideChangedPixels": 0,
+      "regions": [
+        {
+          "label": "북의 별",
+          "visiblyChangedPixels": 8286
+        },
+        {
+          "label": "바구니 손잡이",
+          "visiblyChangedPixels": 13646
+        },
+        {
+          "label": "종이 연",
+          "visiblyChangedPixels": 7021
+        },
+        {
+          "label": "둥근 등",
+          "visiblyChangedPixels": 9405
+        },
+        {
+          "label": "화분 꽃",
+          "visiblyChangedPixels": 2997
+        }
+      ]
+    },
+    {
+      "scene": "colorful_festival_2",
+      "outsideChangedPixels": 0,
+      "regions": [
+        {
+          "label": "북의 별",
+          "visiblyChangedPixels": 8331
+        },
+        {
+          "label": "바구니 손잡이",
+          "visiblyChangedPixels": 6066
+        },
+        {
+          "label": "종이 연",
+          "visiblyChangedPixels": 9890
+        },
+        {
+          "label": "붉은 등",
+          "visiblyChangedPixels": 3866
+        },
+        {
+          "label": "화분 꽃",
+          "visiblyChangedPixels": 5620
+        }
+      ]
+    },
+    {
+      "scene": "colorful_festival_3",
+      "outsideChangedPixels": 0,
+      "regions": [
+        {
+          "label": "북의 별",
+          "visiblyChangedPixels": 8173
+        },
+        {
+          "label": "바구니 손잡이",
+          "visiblyChangedPixels": 7999
+        },
+        {
+          "label": "종이 연",
+          "visiblyChangedPixels": 7150
+        },
+        {
+          "label": "붉은 등",
+          "visiblyChangedPixels": 3702
+        },
+        {
+          "label": "화분 꽃",
+          "visiblyChangedPixels": 1845
+        }
+      ]
+    },
+    {
+      "scene": "moonlight_1",
+      "outsideChangedPixels": 0,
+      "regions": [
+        {
+          "label": "달 모양",
+          "visiblyChangedPixels": 5544
+        },
+        {
+          "label": "연꽃",
+          "visiblyChangedPixels": 30031
+        },
+        {
+          "label": "둥근 등",
+          "visiblyChangedPixels": 12861
+        },
+        {
+          "label": "부엉이 눈",
+          "visiblyChangedPixels": 1538
+        },
+        {
+          "label": "항아리 손잡이",
+          "visiblyChangedPixels": 2366
+        }
+      ]
+    },
+    {
+      "scene": "moonlight_2",
+      "outsideChangedPixels": 0,
+      "regions": [
+        {
+          "label": "달 모양",
+          "visiblyChangedPixels": 2375
+        },
+        {
+          "label": "연꽃",
+          "visiblyChangedPixels": 9165
+        },
+        {
+          "label": "둥근 등",
+          "visiblyChangedPixels": 9520
+        },
+        {
+          "label": "부엉이 눈",
+          "visiblyChangedPixels": 1443
+        },
+        {
+          "label": "나무에 걸린 등",
+          "visiblyChangedPixels": 4749
+        }
+      ]
+    },
+    {
+      "scene": "moonlight_3",
+      "outsideChangedPixels": 0,
+      "regions": [
+        {
+          "label": "달 모양",
+          "visiblyChangedPixels": 11044
+        },
+        {
+          "label": "연꽃",
+          "visiblyChangedPixels": 23932
+        },
+        {
+          "label": "네모 등",
+          "visiblyChangedPixels": 11815
+        },
+        {
+          "label": "부엉이 눈",
+          "visiblyChangedPixels": 1496
+        },
+        {
+          "label": "둥근 등",
+          "visiblyChangedPixels": 8726
+        }
+      ]
+    }
+  ],
+  "transparentAssets": 24,
+  "note": "Pixel analysis only; all raster edits and composites ran in ComfyUI/GPT."
+}

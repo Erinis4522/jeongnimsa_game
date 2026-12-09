@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>내 말로 만드는 정림사지 게임</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app" data-screen="start">
+
+  <section id="start" class="screen">
+    <div class="start-text">
+      <h1>내 말로 만드는<br>정림사지 게임</h1>
+      <p>고르고, 만들고, 바로 플레이!</p>
+      <button class="btn primary huge" id="btn-start">시작하기</button>
+    </div>
+  </section>
+
+  <section id="select" class="screen" hidden>
+    <h2>어떤 게임을 만들어 볼까?</h2>
+    <div class="sentence" id="sentence"></div>
+    <div class="options" id="options" role="group"></div>
+    <button class="btn primary big" id="btn-make" disabled>이 문장으로 게임 만들기</button>
+  </section>
+
+  <section id="prepare" class="screen" hidden aria-live="polite">
+    <div class="prepare-box" id="prepare-wait">
+      <div class="stacking" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <h2>게임 준비 중…</h2>
+      <div class="sentence small" id="prepare-sentence"></div>
+    </div>
+    <div class="prepare-box" id="prepare-error" hidden>
+      <h2>그림을 다 불러오지 못했어요</h2>
+      <p>아직 시간은 가지 않았어요. 다시 준비하면 돼요.</p>
+      <button class="btn primary big" id="btn-retry">다시 준비하기</button>
+    </div>
+  </section>
+
+  <section id="play" class="screen" hidden>
+    <header class="hud">
+      <div class="hud-item"><span>남은 시간</span><b id="hud-time">0</b></div>
+      <div class="hud-item"><span>점수</span><b id="hud-score">0</b></div>
+      <div class="hud-item" id="hud-note-box" hidden><span>찾은 곳</span><b id="hud-note"></b></div>
+      <div class="timebar"><i id="timebar"></i></div>
+    </header>
+    <div id="arena"></div>
+    <div id="cue" hidden><div class="cue-box"><div id="cue-demo" aria-hidden="true"></div><p id="cue-text"></p><small id="cue-note"></small></div></div>
+  </section>
+
+  <section id="result" class="screen" hidden>
+    <img class="cover dim" id="result-bg" alt="">
+    <div class="result-card">
+      <div class="result-top">
+        <img id="result-badge" alt="">
+        <div>
+          <p class="result-line" id="result-line"></p>
+          <p class="result-score"><b id="result-score">0</b>점</p>
+          <p class="result-compare" id="result-compare"></p>
+        </div>
+        <img id="result-guide" alt="">
+      </div>
+      <button class="btn primary big" id="btn-edit">문장 바꿔 다시 만들기</button>
+      <div class="row">
+        <button class="btn" id="btn-again">한 번 더 하기</button>
+        <button class="btn" id="btn-friend">친구에게 도전시키기</button>
+      </div>
+    </div>
+  </section>
+
+  <nav id="tools">
+    <button class="tool" id="btn-home" hidden>처음으로</button>
+    <button class="tool" id="btn-sound" aria-pressed="true">소리 켬</button>
+    <button class="tool" id="btn-pause" hidden>일시정지</button>
+  </nav>
+
+  <div id="dialog" class="dialog" hidden>
+    <div class="dialog-box" role="dialog" aria-modal="true" aria-labelledby="dialog-text">
+      <p id="dialog-text"></p>
+      <div class="row" id="dialog-buttons"></div>
+    </div>
+  </div>
+</main>
+
+<script src="js/options.js"></script>
+<script src="assets/manifest.js"></script>
+<script src="js/core.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/placeholders.js"></script>
+<script src="js/art.js"></script>
+<script src="js/pictures.js"></script>
+<script src="js/mice-spots.js"></script>
+<script src="js/games/stage.js"></script>
+<script src="js/games/mice.js"></script>
+<script src="js/games/tower.js"></script>
+<script src="js/games/spot.js"></script>
+<script src="js/session.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

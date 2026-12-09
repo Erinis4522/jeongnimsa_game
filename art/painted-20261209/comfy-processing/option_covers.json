@@ -1,0 +1,768 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_37b5bbf953b046ce8740d72a697159c7.png"
+    }
+  },
+  "2": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "1",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 640,
+      "height": 480,
+      "crop": "center"
+    }
+  },
+  "3": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "2",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_ready/option/theme_animal_friends"
+    }
+  },
+  "4": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_bae0b232d4a6412bac44fd46d7ac1dd9.png"
+    }
+  },
+  "5": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "4",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 640,
+      "height": 480,
+      "crop": "center"
+    }
+  },
+  "6": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "5",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_ready/option/theme_colorful_festival"
+    }
+  },
+  "7": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_bf34c32fa48848fb8827afc251e70573.png"
+    }
+  },
+  "8": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "7",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 640,
+      "height": 480,
+      "crop": "center"
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "8",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_ready/option/theme_moonlight"
+    }
+  },
+  "10": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_815a080a285147599d6da52daa87d667.png"
+    }
+  },
+  "11": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "10",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 640,
+      "height": 480,
+      "crop": "disabled"
+    }
+  },
+  "12": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_e9dba87786e6497bbf133284d3763538.png"
+    }
+  },
+  "13": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "12",
+        0
+      ],
+      "alpha": [
+        "12",
+        1
+      ]
+    }
+  },
+  "14": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "13",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 640,
+      "height": 336,
+      "crop": "disabled"
+    }
+  },
+  "15": {
+    "class_type": "SplitImageWithAlpha",
+    "inputs": {
+      "image": [
+        "14",
+        0
+      ]
+    }
+  },
+  "16": {
+    "class_type": "InvertMask",
+    "inputs": {
+      "mask": [
+        "15",
+        1
+      ]
+    }
+  },
+  "17": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "11",
+        0
+      ],
+      "source": [
+        "15",
+        0
+      ],
+      "x": 0,
+      "y": 82,
+      "resize_source": false,
+      "mask": [
+        "16",
+        0
+      ]
+    }
+  },
+  "18": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_2d20be5c19274955b1550a7b9bfe8333.png"
+    }
+  },
+  "19": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "18",
+        0
+      ],
+      "alpha": [
+        "18",
+        1
+      ]
+    }
+  },
+  "20": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "19",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 210,
+      "height": 210,
+      "crop": "disabled"
+    }
+  },
+  "21": {
+    "class_type": "SplitImageWithAlpha",
+    "inputs": {
+      "image": [
+        "20",
+        0
+      ]
+    }
+  },
+  "22": {
+    "class_type": "InvertMask",
+    "inputs": {
+      "mask": [
+        "21",
+        1
+      ]
+    }
+  },
+  "23": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "17",
+        0
+      ],
+      "source": [
+        "21",
+        0
+      ],
+      "x": 34,
+      "y": 180,
+      "resize_source": false,
+      "mask": [
+        "22",
+        0
+      ]
+    }
+  },
+  "24": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_dc9e5dea66e24a028b88eaf295699ddc.png"
+    }
+  },
+  "25": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "24",
+        0
+      ],
+      "alpha": [
+        "24",
+        1
+      ]
+    }
+  },
+  "26": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "25",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 210,
+      "height": 210,
+      "crop": "disabled"
+    }
+  },
+  "27": {
+    "class_type": "SplitImageWithAlpha",
+    "inputs": {
+      "image": [
+        "26",
+        0
+      ]
+    }
+  },
+  "28": {
+    "class_type": "InvertMask",
+    "inputs": {
+      "mask": [
+        "27",
+        1
+      ]
+    }
+  },
+  "29": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "23",
+        0
+      ],
+      "source": [
+        "27",
+        0
+      ],
+      "x": 410,
+      "y": 250,
+      "resize_source": false,
+      "mask": [
+        "28",
+        0
+      ]
+    }
+  },
+  "30": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "29",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_ready/option/gameType_mice"
+    }
+  },
+  "31": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_62d70f9b869a4a0f82c434758136e580.png"
+    }
+  },
+  "32": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "31",
+        0
+      ],
+      "alpha": [
+        "31",
+        1
+      ]
+    }
+  },
+  "33": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "32",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 307,
+      "height": 67,
+      "crop": "disabled"
+    }
+  },
+  "34": {
+    "class_type": "SplitImageWithAlpha",
+    "inputs": {
+      "image": [
+        "33",
+        0
+      ]
+    }
+  },
+  "35": {
+    "class_type": "InvertMask",
+    "inputs": {
+      "mask": [
+        "34",
+        1
+      ]
+    }
+  },
+  "36": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "11",
+        0
+      ],
+      "source": [
+        "34",
+        0
+      ],
+      "x": 146,
+      "y": 398,
+      "resize_source": false,
+      "mask": [
+        "35",
+        0
+      ]
+    }
+  },
+  "37": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_8fc924a0bc344d74bf69717ee3384f9f.png"
+    }
+  },
+  "38": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "37",
+        0
+      ],
+      "alpha": [
+        "37",
+        1
+      ]
+    }
+  },
+  "39": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "38",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 288,
+      "height": 115,
+      "crop": "disabled"
+    }
+  },
+  "40": {
+    "class_type": "SplitImageWithAlpha",
+    "inputs": {
+      "image": [
+        "39",
+        0
+      ]
+    }
+  },
+  "41": {
+    "class_type": "InvertMask",
+    "inputs": {
+      "mask": [
+        "40",
+        1
+      ]
+    }
+  },
+  "42": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "36",
+        0
+      ],
+      "source": [
+        "40",
+        0
+      ],
+      "x": 156,
+      "y": 283,
+      "resize_source": false,
+      "mask": [
+        "41",
+        0
+      ]
+    }
+  },
+  "43": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_ce69c5b84b804ce58a99413c155f5ce4.png"
+    }
+  },
+  "44": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "43",
+        0
+      ],
+      "alpha": [
+        "43",
+        1
+      ]
+    }
+  },
+  "45": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "44",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 259,
+      "height": 71,
+      "crop": "disabled"
+    }
+  },
+  "46": {
+    "class_type": "SplitImageWithAlpha",
+    "inputs": {
+      "image": [
+        "45",
+        0
+      ]
+    }
+  },
+  "47": {
+    "class_type": "InvertMask",
+    "inputs": {
+      "mask": [
+        "46",
+        1
+      ]
+    }
+  },
+  "48": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "42",
+        0
+      ],
+      "source": [
+        "46",
+        0
+      ],
+      "x": 170,
+      "y": 212,
+      "resize_source": false,
+      "mask": [
+        "47",
+        0
+      ]
+    }
+  },
+  "49": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_384ed3f510d84128ad7747a5290bdcc5.png"
+    }
+  },
+  "50": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "49",
+        0
+      ],
+      "alpha": [
+        "49",
+        1
+      ]
+    }
+  },
+  "51": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "50",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 230,
+      "height": 65,
+      "crop": "disabled"
+    }
+  },
+  "52": {
+    "class_type": "SplitImageWithAlpha",
+    "inputs": {
+      "image": [
+        "51",
+        0
+      ]
+    }
+  },
+  "53": {
+    "class_type": "InvertMask",
+    "inputs": {
+      "mask": [
+        "52",
+        1
+      ]
+    }
+  },
+  "54": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "48",
+        0
+      ],
+      "source": [
+        "52",
+        0
+      ],
+      "x": 185,
+      "y": 147,
+      "resize_source": false,
+      "mask": [
+        "53",
+        0
+      ]
+    }
+  },
+  "55": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_abe053881de9404d8d05f4655074a55c.png"
+    }
+  },
+  "56": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "55",
+        0
+      ],
+      "alpha": [
+        "55",
+        1
+      ]
+    }
+  },
+  "57": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "56",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 202,
+      "height": 60,
+      "crop": "disabled"
+    }
+  },
+  "58": {
+    "class_type": "SplitImageWithAlpha",
+    "inputs": {
+      "image": [
+        "57",
+        0
+      ]
+    }
+  },
+  "59": {
+    "class_type": "InvertMask",
+    "inputs": {
+      "mask": [
+        "58",
+        1
+      ]
+    }
+  },
+  "60": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "54",
+        0
+      ],
+      "source": [
+        "58",
+        0
+      ],
+      "x": 370,
+      "y": 60,
+      "resize_source": false,
+      "mask": [
+        "59",
+        0
+      ]
+    }
+  },
+  "61": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "60",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_ready/option/gameType_tower"
+    }
+  },
+  "62": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_a3a8e3c0c5334111a4a2bb5ad9c4c651.png"
+    }
+  },
+  "63": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "62",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 316,
+      "height": 316,
+      "crop": "disabled"
+    }
+  },
+  "64": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_356ffb10211d4f1792c7a4bcc59dcea7.png"
+    }
+  },
+  "65": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "64",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 316,
+      "height": 316,
+      "crop": "disabled"
+    }
+  },
+  "66": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "11",
+        0
+      ],
+      "source": [
+        "63",
+        0
+      ],
+      "x": 0,
+      "y": 82,
+      "resize_source": false
+    }
+  },
+  "67": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "66",
+        0
+      ],
+      "source": [
+        "65",
+        0
+      ],
+      "x": 324,
+      "y": 82,
+      "resize_source": false
+    }
+  },
+  "68": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "67",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_ready/option/gameType_spot_difference"
+    }
+  }
+}

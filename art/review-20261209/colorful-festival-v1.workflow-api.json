@@ -1,0 +1,114 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "anima-base-v1.0.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen_3_06b_base.safetensors",
+      "type": "stable_diffusion",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "qwen_image_vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": "A polished hand-painted 2D casual game environment illustration, soft gouache color shapes, subtle paper texture, clean readable silhouette, delicate colored contours, restrained warm cream and sage green palette, gentle rounded trees, carefully simplified Korean landscape, refined cozy storybook art direction, modern premium indie game visual quality, soft directional lighting. Jeongnimsa temple site in Buyeo Korea, one slender pale granite Korean stone pagoda, exactly five stacked stone storeys, five distinct broad thin stone roof slabs that become progressively smaller toward the top, low square stone pedestal, straight elegant silhouette. Wide 16:9 landscape gameplay background. Elevated shallow angle looking onto a broad open courtyard. The horizon is high at the upper quarter of the image, only the upper quarter is sky. The central and lower seventy percent is an uninterrupted flat quiet lawn with a little warm sand, designed for game targets to be overlaid. Small distant pagoda at far upper left edge, trees restricted to extreme side edges, no foreground objects, no holes, no paths across the middle, no buildings or objects in the central playing area. Warm late-afternoon festival atmosphere, a sparse strand of small muted coral and golden triangular pennants near the very top edge. Festive decorations only at the outer edges. The large central lawn stays completely open and calm. No people."
+    }
+  },
+  "5": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": "text, letters, numbers, logo, watermark, title, UI, buttons, border, frame, thick black outlines, clipart, emoji, flat vector icon, oversaturated, neon, harsh outlines, 3d render, photograph, photorealistic, realistic photograph, dark foreground, clutter, people, person, human, mouse, animal, characters, monster, modern buildings, red wooden pagoda, Japanese temple, Chinese palace, multiple pagodas, mountain in foreground"
+    }
+  },
+  "6": {
+    "class_type": "EmptySD3LatentImage",
+    "inputs": {
+      "width": 1280,
+      "height": 720,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ],
+      "seed": 26120903,
+      "steps": 24,
+      "cfg": 4.5,
+      "sampler_name": "euler_ancestral",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "8",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 1920,
+      "height": 1080,
+      "crop": "disabled"
+    }
+  },
+  "10": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "9",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_review_20261209/colorful-festival-v1"
+    }
+  }
+}

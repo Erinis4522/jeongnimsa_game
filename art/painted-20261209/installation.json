@@ -1,0 +1,22 @@
+{
+  "status": "installed",
+  "newRasterAssets": 50,
+  "totalSlots": 53,
+  "scenes": 9,
+  "gptEditRecords": 29,
+  "webFiles": [
+    "index.html",
+    "style.css",
+    "art-slots.html",
+    "js/art.js",
+    "js/pictures.js",
+    "js/app.js",
+    "js/options.js",
+    "js/games/spot.js",
+    "js/mice-spots.js",
+    "js/painted-scenes.js"
+  ],
+  "archive": "C:\\Users\\ksb\\Desktop\\jeongnimsa_game\\art\\painted-20261209",
+  "checks": "162 simulated rounds; 9 scene pixel checks; JS syntax; file hash readback",
+  "browserPlaytest": "Not completed: native browser automation was unavailable."
+}

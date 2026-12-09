@@ -1,0 +1,182 @@
+[
+  {
+    "id": "animal_friends_1_raw",
+    "slot": "painted/animal_friends_1_a",
+    "prompt_id": "523227da-78a8-4611-a4e0-a0feafeb1775",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\illustrated-art-v1\\raw\\animal_friends_1_raw.png",
+    "comfy_output": {
+      "filename": "animal_friends_1_raw_00001_.png",
+      "subfolder": "jeongnimsa_painted_20261209",
+      "type": "output"
+    }
+  },
+  {
+    "id": "animal_friends_2_raw",
+    "slot": "painted/animal_friends_2_a",
+    "prompt_id": "77bcdac4-be34-4805-8e00-ce53b84e7973",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\illustrated-art-v1\\raw\\animal_friends_2_raw.png",
+    "comfy_output": {
+      "filename": "animal_friends_2_raw_00001_.png",
+      "subfolder": "jeongnimsa_painted_20261209",
+      "type": "output"
+    }
+  },
+  {
+    "id": "animal_friends_3_raw",
+    "slot": "painted/animal_friends_3_a",
+    "prompt_id": "8493b12e-a681-4898-864b-5f817095c6b4",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\illustrated-art-v1\\raw\\animal_friends_3_raw.png",
+    "comfy_output": {
+      "filename": "animal_friends_3_raw_00001_.png",
+      "subfolder": "jeongnimsa_painted_20261209",
+      "type": "output"
+    }
+  },
+  {
+    "id": "colorful_festival_1_raw",
+    "slot": "painted/colorful_festival_1_a",
+    "prompt_id": "82643eef-f5d8-484d-9df8-64ab4286fd3c",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\illustrated-art-v1\\raw\\colorful_festival_1_raw.png",
+    "comfy_output": {
+      "filename": "colorful_festival_1_raw_00001_.png",
+      "subfolder": "jeongnimsa_painted_20261209",
+      "type": "output"
+    }
+  },
+  {
+    "id": "colorful_festival_2_raw",
+    "slot": "painted/colorful_festival_2_a",
+    "prompt_id": "510f7c7e-94e3-4860-8ea0-9252e934867c",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\illustrated-art-v1\\raw\\colorful_festival_2_raw.png",
+    "comfy_output": {
+      "filename": "colorful_festival_2_raw_00001_.png",
+      "subfolder": "jeongnimsa_painted_20261209",
+      "type": "output"
+    }
+  },
+  {
+    "id": "colorful_festival_3_raw",
+    "slot": "painted/colorful_festival_3_a",
+    "prompt_id": "04fa0229-6913-44a1-9b62-9c3820e70dcf",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\illustrated-art-v1\\raw\\colorful_festival_3_raw.png",
+    "comfy_output": {
+      "filename": "colorful_festival_3_raw_00001_.png",
+      "subfolder": "jeongnimsa_painted_20261209",
+      "type": "output"
+    }
+  },
+  {
+    "id": "moonlight_1_raw",
+    "slot": "painted/moonlight_1_a",
+    "prompt_id": "85245b54-ca97-41ae-a1e6-b50e885f1475",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\illustrated-art-v1\\raw\\moonlight_1_raw.png",
+    "comfy_output": {
+      "filename": "moonlight_1_raw_00001_.png",
+      "subfolder": "jeongnimsa_painted_20261209",
+      "type": "output"
+    }
+  },
+  {
+    "id": "moonlight_2_raw",
+    "slot": "painted/moonlight_2_a",
+    "prompt_id": "96a5d621-66c3-40fe-96e1-aa67f15803e8",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\illustrated-art-v1\\raw\\moonlight_2_raw.png",
+    "comfy_output": {
+      "filename": "moonlight_2_raw_00001_.png",
+      "subfolder": "jeongnimsa_painted_20261209",
+      "type": "output"
+    }
+  },
+  {
+    "id": "moonlight_3_raw",
+    "slot": "painted/moonlight_3_a",
+    "prompt_id": "aa443529-a54a-4fc6-a1d1-4724aea16dde",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\illustrated-art-v1\\raw\\moonlight_3_raw.png",
+    "comfy_output": {
+      "filename": "moonlight_3_raw_00001_.png",
+      "subfolder": "jeongnimsa_painted_20261209",
+      "type": "output"
+    }
+  },
+  {
+    "id": "mouse_animal_friends_raw",
+    "slot": "mice/mouse_animal_friends_idle",
+    "prompt_id": "88cc2d9a-a259-4e61-ae8b-6c1ae6e7e715",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\illustrated-art-v1\\raw\\mouse_animal_friends_raw.png",
+    "comfy_output": {
+      "filename": "mouse_animal_friends_raw_00001_.png",
+      "subfolder": "jeongnimsa_painted_20261209",
+      "type": "output"
+    }
+  },
+  {
+    "id": "mouse_colorful_festival_raw",
+    "slot": "mice/mouse_colorful_festival_idle",
+    "prompt_id": "d5cd6083-dcdc-4f35-98ed-74ebeda596a3",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\illustrated-art-v1\\raw\\mouse_colorful_festival_raw.png",
+    "comfy_output": {
+      "filename": "mouse_colorful_festival_raw_00001_.png",
+      "subfolder": "jeongnimsa_painted_20261209",
+      "type": "output"
+    }
+  },
+  {
+    "id": "mouse_moonlight_raw",
+    "slot": "mice/mouse_moonlight_idle",
+    "prompt_id": "ac0504db-c841-45ae-9ee3-26a47568a274",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\illustrated-art-v1\\raw\\mouse_moonlight_raw.png",
+    "comfy_output": {
+      "filename": "mouse_moonlight_raw_00001_.png",
+      "subfolder": "jeongnimsa_painted_20261209",
+      "type": "output"
+    }
+  },
+  {
+    "id": "pagoda_raw",
+    "slot": "tower/master",
+    "prompt_id": "a30fc5a3-d255-436c-be70-cec303ad5a9c",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\illustrated-art-v1\\raw\\pagoda_raw.png",
+    "comfy_output": {
+      "filename": "pagoda_raw_00001_.png",
+      "subfolder": "jeongnimsa_painted_20261209",
+      "type": "output"
+    }
+  },
+  {
+    "id": "hall_raw",
+    "slot": "mice/hall_master",
+    "prompt_id": "ee04c9ce-1a42-432c-9554-bd182d073101",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\illustrated-art-v1\\raw\\hall_raw.png",
+    "comfy_output": {
+      "filename": "hall_raw_00001_.png",
+      "subfolder": "jeongnimsa_painted_20261209",
+      "type": "output"
+    }
+  },
+  {
+    "id": "motifs_raw",
+    "slot": "effect/motifs",
+    "prompt_id": "4c3ed0ac-3c21-4915-a15b-cf1020787b69",
+    "status": "downloaded",
+    "output": "C:\\Users\\ksb\\Documents\\ChatGPT\\ASSETS\\jeongnimsa-game-maker\\illustrated-art-v1\\raw\\motifs_raw.png",
+    "comfy_output": {
+      "filename": "motifs_raw_00001_.png",
+      "subfolder": "jeongnimsa_painted_20261209",
+      "type": "output"
+    }
+  }
+]

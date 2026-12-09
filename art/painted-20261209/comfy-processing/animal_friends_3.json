@@ -1,0 +1,273 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_f85136e95d8e4a6195fe4840b8b3c6d0.png"
+    }
+  },
+  "2": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "1",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 1200,
+      "height": 1200,
+      "crop": "disabled"
+    }
+  },
+  "3": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_e649fb24af4b43bc9013cbecff94863b.png"
+    }
+  },
+  "4": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "3",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 1200,
+      "height": 1200,
+      "crop": "disabled"
+    }
+  },
+  "5": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 0.0,
+      "width": 1200,
+      "height": 1200
+    }
+  },
+  "6": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 1.0,
+      "width": 194,
+      "height": 234
+    }
+  },
+  "7": {
+    "class_type": "FeatherMask",
+    "inputs": {
+      "mask": [
+        "6",
+        0
+      ],
+      "left": 12,
+      "top": 12,
+      "right": 12,
+      "bottom": 12
+    }
+  },
+  "8": {
+    "class_type": "MaskComposite",
+    "inputs": {
+      "destination": [
+        "5",
+        0
+      ],
+      "source": [
+        "7",
+        0
+      ],
+      "x": 238,
+      "y": 640,
+      "operation": "add"
+    }
+  },
+  "9": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 1.0,
+      "width": 176,
+      "height": 244
+    }
+  },
+  "10": {
+    "class_type": "FeatherMask",
+    "inputs": {
+      "mask": [
+        "9",
+        0
+      ],
+      "left": 12,
+      "top": 12,
+      "right": 12,
+      "bottom": 12
+    }
+  },
+  "11": {
+    "class_type": "MaskComposite",
+    "inputs": {
+      "destination": [
+        "8",
+        0
+      ],
+      "source": [
+        "10",
+        0
+      ],
+      "x": 706,
+      "y": 580,
+      "operation": "add"
+    }
+  },
+  "12": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 1.0,
+      "width": 188,
+      "height": 178
+    }
+  },
+  "13": {
+    "class_type": "FeatherMask",
+    "inputs": {
+      "mask": [
+        "12",
+        0
+      ],
+      "left": 12,
+      "top": 12,
+      "right": 12,
+      "bottom": 12
+    }
+  },
+  "14": {
+    "class_type": "MaskComposite",
+    "inputs": {
+      "destination": [
+        "11",
+        0
+      ],
+      "source": [
+        "13",
+        0
+      ],
+      "x": 542,
+      "y": 760,
+      "operation": "add"
+    }
+  },
+  "15": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 1.0,
+      "width": 128,
+      "height": 90
+    }
+  },
+  "16": {
+    "class_type": "FeatherMask",
+    "inputs": {
+      "mask": [
+        "15",
+        0
+      ],
+      "left": 12,
+      "top": 12,
+      "right": 12,
+      "bottom": 12
+    }
+  },
+  "17": {
+    "class_type": "MaskComposite",
+    "inputs": {
+      "destination": [
+        "14",
+        0
+      ],
+      "source": [
+        "16",
+        0
+      ],
+      "x": 772,
+      "y": 396,
+      "operation": "add"
+    }
+  },
+  "18": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 1.0,
+      "width": 80,
+      "height": 78
+    }
+  },
+  "19": {
+    "class_type": "FeatherMask",
+    "inputs": {
+      "mask": [
+        "18",
+        0
+      ],
+      "left": 12,
+      "top": 12,
+      "right": 12,
+      "bottom": 12
+    }
+  },
+  "20": {
+    "class_type": "MaskComposite",
+    "inputs": {
+      "destination": [
+        "17",
+        0
+      ],
+      "source": [
+        "19",
+        0
+      ],
+      "x": 708,
+      "y": 316,
+      "operation": "add"
+    }
+  },
+  "21": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "2",
+        0
+      ],
+      "source": [
+        "4",
+        0
+      ],
+      "x": 0,
+      "y": 0,
+      "resize_source": false,
+      "mask": [
+        "20",
+        0
+      ]
+    }
+  },
+  "22": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "2",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_ready/painted/animal_friends_3_a"
+    }
+  },
+  "23": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "21",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_ready/painted/animal_friends_3_b"
+    }
+  }
+}

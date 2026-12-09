@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "simulatedRounds": 162,
+  "themes": 3,
+  "difficulties": 3,
+  "viewports": 3,
+  "assetSlots": 53,
+  "checks": [
+    "score and completion",
+    "duplicate taps",
+    "incorrect-tap cooldown",
+    "scene cycling",
+    "deterministic first scene",
+    "44px minimum hit areas",
+    "painted patch count",
+    "all game asset references",
+    "HTML script references"
+  ]
+}

@@ -1,0 +1,638 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "jn_23645885b9444849a78a3e31c0a35532.png"
+    }
+  },
+  "2": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "1",
+        0
+      ],
+      "alpha": [
+        "1",
+        1
+      ]
+    }
+  },
+  "3": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "image": [
+        "2",
+        0
+      ],
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    }
+  },
+  "4": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "3",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 400,
+      "height": 400,
+      "crop": "disabled"
+    }
+  },
+  "5": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 0.0,
+      "width": 400,
+      "height": 400
+    }
+  },
+  "6": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "5",
+        0
+      ]
+    }
+  },
+  "7": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 1.0,
+      "width": 400,
+      "height": 400
+    }
+  },
+  "8": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "6",
+        0
+      ],
+      "alpha": [
+        "7",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "8",
+        0
+      ],
+      "source": [
+        "4",
+        0
+      ],
+      "x": 0,
+      "y": 0,
+      "resize_source": false
+    }
+  },
+  "10": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "9",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_ready/effect/success"
+    }
+  },
+  "11": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "image": [
+        "2",
+        0
+      ],
+      "x": 512,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    }
+  },
+  "12": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "11",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 400,
+      "height": 400,
+      "crop": "disabled"
+    }
+  },
+  "13": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 0.0,
+      "width": 400,
+      "height": 400
+    }
+  },
+  "14": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "13",
+        0
+      ]
+    }
+  },
+  "15": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 1.0,
+      "width": 400,
+      "height": 400
+    }
+  },
+  "16": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "14",
+        0
+      ],
+      "alpha": [
+        "15",
+        0
+      ]
+    }
+  },
+  "17": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "16",
+        0
+      ],
+      "source": [
+        "12",
+        0
+      ],
+      "x": 0,
+      "y": 0,
+      "resize_source": false
+    }
+  },
+  "18": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "17",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_ready/effect/fail"
+    }
+  },
+  "19": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "image": [
+        "2",
+        0
+      ],
+      "x": 1024,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    }
+  },
+  "20": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "19",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 640,
+      "height": 640,
+      "crop": "disabled"
+    }
+  },
+  "21": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 0.0,
+      "width": 640,
+      "height": 640
+    }
+  },
+  "22": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "21",
+        0
+      ]
+    }
+  },
+  "23": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 1.0,
+      "width": 640,
+      "height": 640
+    }
+  },
+  "24": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "22",
+        0
+      ],
+      "alpha": [
+        "23",
+        0
+      ]
+    }
+  },
+  "25": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "24",
+        0
+      ],
+      "source": [
+        "20",
+        0
+      ],
+      "x": 0,
+      "y": 0,
+      "resize_source": false
+    }
+  },
+  "26": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "25",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_ready/screen/result"
+    }
+  },
+  "27": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "19",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 600,
+      "height": 600,
+      "crop": "disabled"
+    }
+  },
+  "28": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 0.0,
+      "width": 800,
+      "height": 600
+    }
+  },
+  "29": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "28",
+        0
+      ]
+    }
+  },
+  "30": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 1.0,
+      "width": 800,
+      "height": 600
+    }
+  },
+  "31": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "29",
+        0
+      ],
+      "alpha": [
+        "30",
+        0
+      ]
+    }
+  },
+  "32": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "31",
+        0
+      ],
+      "source": [
+        "27",
+        0
+      ],
+      "x": 100,
+      "y": 0,
+      "resize_source": false
+    }
+  },
+  "33": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "32",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_ready/effect/complete"
+    }
+  },
+  "34": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "image": [
+        "2",
+        0
+      ],
+      "x": 0,
+      "y": 512,
+      "width": 512,
+      "height": 512
+    }
+  },
+  "35": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "34",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 400,
+      "height": 400,
+      "crop": "disabled"
+    }
+  },
+  "36": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 0.0,
+      "width": 640,
+      "height": 400
+    }
+  },
+  "37": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "36",
+        0
+      ]
+    }
+  },
+  "38": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 1.0,
+      "width": 640,
+      "height": 400
+    }
+  },
+  "39": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "37",
+        0
+      ],
+      "alpha": [
+        "38",
+        0
+      ]
+    }
+  },
+  "40": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "39",
+        0
+      ],
+      "source": [
+        "35",
+        0
+      ],
+      "x": 120,
+      "y": 0,
+      "resize_source": false
+    }
+  },
+  "41": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "40",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_ready/tower/deco_animal_friends"
+    }
+  },
+  "42": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "image": [
+        "2",
+        0
+      ],
+      "x": 512,
+      "y": 512,
+      "width": 512,
+      "height": 512
+    }
+  },
+  "43": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "42",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 400,
+      "height": 400,
+      "crop": "disabled"
+    }
+  },
+  "44": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 0.0,
+      "width": 640,
+      "height": 400
+    }
+  },
+  "45": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "44",
+        0
+      ]
+    }
+  },
+  "46": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 1.0,
+      "width": 640,
+      "height": 400
+    }
+  },
+  "47": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "45",
+        0
+      ],
+      "alpha": [
+        "46",
+        0
+      ]
+    }
+  },
+  "48": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "47",
+        0
+      ],
+      "source": [
+        "43",
+        0
+      ],
+      "x": 120,
+      "y": 0,
+      "resize_source": false
+    }
+  },
+  "49": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "48",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_ready/tower/deco_colorful_festival"
+    }
+  },
+  "50": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "image": [
+        "2",
+        0
+      ],
+      "x": 1024,
+      "y": 512,
+      "width": 512,
+      "height": 512
+    }
+  },
+  "51": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "50",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 400,
+      "height": 400,
+      "crop": "disabled"
+    }
+  },
+  "52": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 0.0,
+      "width": 640,
+      "height": 400
+    }
+  },
+  "53": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "52",
+        0
+      ]
+    }
+  },
+  "54": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 1.0,
+      "width": 640,
+      "height": 400
+    }
+  },
+  "55": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "53",
+        0
+      ],
+      "alpha": [
+        "54",
+        0
+      ]
+    }
+  },
+  "56": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "55",
+        0
+      ],
+      "source": [
+        "51",
+        0
+      ],
+      "x": 120,
+      "y": 0,
+      "resize_source": false
+    }
+  },
+  "57": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "56",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_ready/tower/deco_moonlight"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+window.ART_MANIFEST = {"live": false, "stats": false, "files": {"background/animal_friends": "background/animal_friends.png?v=1796787047", "background/colorful_festival": "background/colorful_festival.png?v=1796787047", "background/moonlight": "background/moonlight.png?v=1796787047"}};

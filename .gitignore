@@ -1,0 +1,3 @@
+server/settings.env
+server/stats.jsonl
+__pycache__/

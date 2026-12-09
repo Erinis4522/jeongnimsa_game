@@ -1,0 +1,114 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "NovaAnimeAMV70.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen_3_06b_base.safetensors",
+      "type": "stable_diffusion",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "qwen_image_vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": "masterpiece, best quality, very aesthetic, beautifully hand-painted storybook game illustration, soft warm light, subtle brush texture, rich natural colors, appealing readable silhouettes, coherent scene perspective, thin colored contours, polished 2D game art, no text, no UI. One long single-storey traditional Korean temple hall in FRONT ELEVATION, wide horizontal low gray tiled roof with gently curved eaves, warm muted wooden columns and cream walls, FOUR clearly separated open rectangular dark doorways arranged symmetrically, two doors on the left and two doors on the right with a broad solid central wall section, low stone foundation. Full building visible, isolated on clean white background, no people, no props, no vegetation, no ground, no cast shadow. Detailed painted architectural game asset."
+    }
+  },
+  "5": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": "worst quality, low quality, flat vector, clipart, geometric shapes, thick black outlines, photograph, photorealistic, 3d render, text, letters, numbers, watermark, logo, border, frame, comparison image, collage, human, people, duplicate animal, scary, horror"
+    }
+  },
+  "6": {
+    "class_type": "EmptySD3LatentImage",
+    "inputs": {
+      "width": 1280,
+      "height": 672,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ],
+      "seed": 26121202,
+      "steps": 24,
+      "cfg": 4.5,
+      "sampler_name": "euler_ancestral",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "8",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 1280,
+      "height": 672,
+      "crop": "disabled"
+    }
+  },
+  "10": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "9",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_painted_20261209/hall_raw"
+    }
+  }
+}

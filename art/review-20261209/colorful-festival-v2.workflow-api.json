@@ -1,0 +1,114 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "NovaAnimeAMV70.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen_3_06b_base.safetensors",
+      "type": "stable_diffusion",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "qwen_image_vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": "masterpiece, best quality, very aesthetic, scenery, no humans, a richly hand-painted 2D game environment background, delicate visible painterly brushwork, beautiful soft natural light, atmospheric depth, sophisticated colors, lush but restrained landscape painting, traditional Korean garden atmosphere. A wide landscape shot looking slightly down onto a broad empty lawn. The distant tree line and sky occupy only the top quarter. Most of the picture is a large softly shaded open grassy foreground with delicate natural texture. Soft leafy trees frame only the far left and far right edges. The middle of the lawn is open, level and easy to read. No buildings, no pagodas, no statues, no characters, no people, no grid lines, no playing court, no geometric shapes, no text, no interface. Warm honey-gold afternoon sunlight in a garden prepared for a local festival, a few small pastel coral and gold fabric flags hanging between trees only along the top edge, tiny flowers at the outer corners, softly glowing green lawn and golden leaves."
+    }
+  },
+  "5": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": "worst quality, low quality, flat vector, clipart, icon, infographic, corporate illustration, geometric shapes, solid color blocks, thick outlines, heavy black lines, 3d, photograph, text, letters, numbers, watermark, logo, frame, border, person, human, people, characters, animal, building, pagoda, statue, court, grid"
+    }
+  },
+  "6": {
+    "class_type": "EmptySD3LatentImage",
+    "inputs": {
+      "width": 1280,
+      "height": 720,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ],
+      "seed": 26120913,
+      "steps": 24,
+      "cfg": 4.5,
+      "sampler_name": "euler_ancestral",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "8",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 1920,
+      "height": 1080,
+      "crop": "disabled"
+    }
+  },
+  "10": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "9",
+        0
+      ],
+      "filename_prefix": "jeongnimsa_review_20261209/colorful-festival-v2"
+    }
+  }
+}

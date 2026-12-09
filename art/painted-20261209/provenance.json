@@ -1,0 +1,208 @@
+{
+  "workflow": "ComfyUI original → GPT edit → ComfyUI crop/mask/composite",
+  "gptEdits": [
+    {
+      "id": "animal_friends_1_a",
+      "source": "comfy-originals/animal_friends_1_raw.png",
+      "file": "gpt-edits/animal_friends_1_a.png",
+      "prompt": "Edit this provided ComfyUI illustration, using it as the actual source. Keep the arrangement, silhouettes and positions of all animals, props, path, trees and walls. Refine the existing colors and surfaces into a cohesive hand-painted storybook illustration with subtle brush texture, soft natural lighting and delicate colored contours instead of thick dark line art. Replace ONLY the specified incorrect main tower/pavilion with a recognizable pale granite Korean five-story stone pagoda: exactly five separate gradually decreasing thin stone roof tiers, low square stone base, no wooden upper pavilion. Keep the tower within the existing tower area. Extend the existing garden into any white void and replace the floating cutaway soil sides with continuous garden scenery; keep all existing target objects untouched in position. Produce one full square scene, same framing and dimensions. No text, UI, rings, numbers, labels or comparison. Do not add new animals or props. The main tall stone column with wooden roof at upper center is the pagoda replacement target. Keep the two side halls. Preserve the single orange scarfed cat, the white rabbit, the blue ground bird, the apple basket and orange butterflies at exactly their existing positions.",
+      "sha256": "D328A5B26EF6A8FA30EF944A69207F3A2EBB04B1284A796C9B139BD32845C9C5"
+    },
+    {
+      "id": "animal_friends_2_a",
+      "source": "comfy-originals/animal_friends_2_raw.png",
+      "file": "gpt-edits/animal_friends_2_a.png",
+      "prompt": "Edit this provided ComfyUI illustration, using it as the actual source. Keep the arrangement, silhouettes and positions of all animals, props, path, trees and walls. Refine the existing colors and surfaces into a cohesive hand-painted storybook illustration with subtle brush texture, soft natural lighting and delicate colored contours instead of thick dark line art. Replace ONLY the specified incorrect main tower/pavilion with a recognizable pale granite Korean five-story stone pagoda: exactly five separate gradually decreasing thin stone roof tiers, low square stone base, no wooden upper pavilion. Keep the tower within the existing tower area. Extend the existing garden into any white void and replace the floating cutaway soil sides with continuous garden scenery; keep all existing target objects untouched in position. Produce one full square scene, same framing and dimensions. No text, UI, rings, numbers, labels or comparison. Do not add new animals or props. The dominant wooden pavilion in the upper right is the pagoda replacement target. Keep the little stone lantern on the left. Preserve the cat, both rabbits, bird, orange butterfly and apple basket at their exact positions.",
+      "sha256": "B3A90BBC73E2CFBCA0C9A567AE902A8A26998B2E44D0045160790D1E2D49A0BD"
+    },
+    {
+      "id": "animal_friends_3_a",
+      "source": "comfy-originals/animal_friends_3_raw.png",
+      "file": "gpt-edits/animal_friends_3_a.png",
+      "prompt": "Edit this provided ComfyUI illustration, using it as the actual source. Keep the arrangement, silhouettes and positions of all animals, props, path, trees and walls. Refine the existing colors and surfaces into a cohesive hand-painted storybook illustration with subtle brush texture, soft natural lighting and delicate colored contours instead of thick dark line art. Replace ONLY the specified incorrect main tower/pavilion with a recognizable pale granite Korean five-story stone pagoda: exactly five separate gradually decreasing thin stone roof tiers, low square stone base, no wooden upper pavilion. Keep the tower within the existing tower area. Extend the existing garden into any white void and replace the floating cutaway soil sides with continuous garden scenery; keep all existing target objects untouched in position. Produce one full square scene, same framing and dimensions. No text, UI, rings, numbers, labels or comparison. Do not add new animals or props. The tall wooden pavilion in the upper center-left is the pagoda replacement target. Keep the stone wall and foreground stone lanterns. Preserve the scarfed cat, white rabbit, apple basket, both blue birds and orange butterfly at their exact positions.",
+      "sha256": "92D3CD174CF818EC85C43C488AA34389F160FF8C1628935F30362558025387F4"
+    },
+    {
+      "id": "animal_friends_1_b",
+      "source": "gpt-edits/animal_friends_1_a.png",
+      "file": "gpt-edits/animal_friends_1_b.png",
+      "prompt": "Make a spot-the-difference alternate version of this EXACT provided illustration. Edit only these FIVE local regions: 1. Remove the red neck scarf of the orange cat entirely, leaving orange fur. 2. Bend the white rabbit's right ear downward, keeping its body fixed. 3. Remove the blue ground bird entirely and restore the grass underneath. 4. Replace the red apples inside the basket with clearly visible yellow pears, keeping basket unchanged. 5. Remove BOTH orange butterflies at the right side and restore foliage, treating the butterfly pair as one region. Every other pixel, framing, positions, sizes, lighting, brush texture, buildings, plants and colors must stay identical. No labels, rings, numbers, comparison layout or new objects elsewhere. Output a single image exactly the same square dimensions.",
+      "sha256": "1F7BCF5F478EDA5D9197CF08DF60C74907092B4A932FD5F8B4D8FF6C3566168D"
+    },
+    {
+      "id": "animal_friends_2_b",
+      "source": "gpt-edits/animal_friends_2_a.png",
+      "file": "gpt-edits/animal_friends_2_b.png",
+      "prompt": "Make a spot-the-difference alternate version of this EXACT provided illustration. Edit only these FIVE local regions: 1. Remove the red scarf from the orange cat. 2. On the UPPER rabbit (right middle), bend its right ear downward, keep lower rabbit untouched. 3. Remove the blue bird at far right completely and restore grass. 4. Replace the basket's red apples with yellow pears, keeping basket fixed. 5. Remove the orange butterfly next to the basket entirely and restore grass. Every other pixel, framing, positions, sizes, lighting, brush texture, buildings, plants and colors must stay identical. No labels, rings, numbers, comparison layout or new objects elsewhere. Output a single image exactly the same square dimensions.",
+      "sha256": "343038FDCF338D9012D1BFC871E7349BF0E5E76BA92CC54548F637B3279503F1"
+    },
+    {
+      "id": "animal_friends_3_b",
+      "source": "gpt-edits/animal_friends_3_a.png",
+      "file": "gpt-edits/animal_friends_3_b.png",
+      "prompt": "Make a spot-the-difference alternate version of this EXACT provided illustration. Edit only these FIVE local regions: 1. Remove the red scarf from the orange cat, replace with fur. 2. Bend the white rabbit's right ear downward. 3. Remove the RIGHT darker blue bird from the stone wall, restore stone wall and foliage, keep left bird. 4. Replace the red apples in the basket with yellow pears. 5. Remove the orange butterfly above the birds entirely and restore foliage. Every other pixel, framing, positions, sizes, lighting, brush texture, buildings, plants and colors must stay identical. No labels, rings, numbers, comparison layout or new objects elsewhere. Output a single image exactly the same square dimensions.",
+      "sha256": "33756F81F35B7789E57E8A1C0C5B2BC4B21A28089921CC3203ACEA8B0363D975"
+    },
+    {
+      "id": "colorful_festival_1_a",
+      "source": "comfy-originals/colorful_festival_1_raw.png",
+      "file": "gpt-edits/colorful_festival_1_a.png",
+      "prompt": "Edit this supplied ComfyUI illustration as the actual source. Preserve the complete scene composition, object positions, sizes and silhouettes of all small props. Refine its harsh cartoon outlines and flat fills into polished hand-painted storybook game illustration: delicate colored contours, layered foliage, textured stone, warm soft light, subtle brush texture. Replace main central hall with exactly five-tier pale granite Korean stone pagoda, no wood, stacked decreasing low roof slabs. Preserve drum lower left, orange kite upper right, foreground flower pot, basket lower right, hanging lantern left and pennants. Remove the strange key-like ground marks and court lines, restore natural stone path. Extend any remaining white void or cutaway soil into continuous natural landscape. Output one square illustration, same framing. No text, UI, marks, labels, comparison, people or extra decorative objects.",
+      "sha256": "B49ADF5FF141EAFD36716636B03A939F91BE81545170566FB9ACC59F9D40B0CB"
+    },
+    {
+      "id": "colorful_festival_1_b",
+      "source": "gpt-edits/colorful_festival_1_a.png",
+      "file": "gpt-edits/colorful_festival_1_b.png",
+      "prompt": "Create an alternate spot-the-difference version of this exact provided finished illustration. Make precisely FIVE localized edits: 1. Add one large cream five-point star painted on the FRONT RED SIDE of the drum lower left. 2. Remove the upper blossom from the LEFT flower pot, leaving its two lower flowers. 3. Remove the hanging round lantern at LEFT, including its thin hanging stem, restore background. 4. Remove the picnic basket HANDLE only, leaving lid and basket. 5. Replace the orange diamond kite at right with a clearly ROUND orange paper fan on the same stick, no size increase beyond existing kite bounds. Preserve all remaining pixels, positions, texture, buildings, landscape, framing and dimensions exactly. No extra objects, outlines, labels, comparison layout, markers or text. One square image.",
+      "sha256": "DDF76F7B02FF87282D0A637863B2B847AA2369250AB835347B49397C373814D2"
+    },
+    {
+      "id": "colorful_festival_2_a",
+      "source": "comfy-originals/colorful_festival_2_raw.png",
+      "file": "gpt-edits/colorful_festival_2_a.png",
+      "prompt": "Edit this supplied ComfyUI illustration as the actual source. Preserve the complete scene composition, object positions, sizes and silhouettes of all small props. Refine its harsh cartoon outlines and flat fills into polished hand-painted storybook game illustration: delicate colored contours, layered foliage, textured stone, warm soft light, subtle brush texture. Replace upper right large wooden pavilion with exactly five-tier pale granite Korean stone pagoda, no wood, stacked decreasing low roof slabs. Preserve stone lantern upper left, red drum, 2 flower pots, basket right, red kite and red hanging lantern at left. Extend any remaining white void or cutaway soil into continuous natural landscape. Output one square illustration, same framing. No text, UI, marks, labels, comparison, people or extra decorative objects.",
+      "sha256": "B23D75A4ABFBF4B284C9B0B7079A0494C92F19A9C656156FA21517EF1858C13F"
+    },
+    {
+      "id": "colorful_festival_2_b",
+      "source": "gpt-edits/colorful_festival_2_a.png",
+      "file": "gpt-edits/colorful_festival_2_b.png",
+      "prompt": "Create an alternate spot-the-difference version of this exact provided finished illustration. Make precisely FIVE localized edits: 1. Add one large cream five-point star painted on the red FRONT face of the drum. 2. Remove the TOP blossom from the foreground pink flower pot, retain the other blossoms. 3. Remove the small red lantern at far LEFT, restore foliage underneath. 4. Remove the picnic basket HANDLE only, leave basket and lid. 5. Replace the red diamond kite at right with a round red paper fan at same place, similar size. Preserve all remaining pixels, positions, texture, buildings, landscape, framing and dimensions exactly. No extra objects, outlines, labels, comparison layout, markers or text. One square image.",
+      "sha256": "F590C3BF95A38A7AF74E3FFD252D1294435B1BCA95BD62109742FD231079EE3E"
+    },
+    {
+      "id": "colorful_festival_3_a",
+      "source": "comfy-originals/colorful_festival_3_raw.png",
+      "file": "gpt-edits/colorful_festival_3_a.png",
+      "prompt": "Edit this supplied ComfyUI illustration as the actual source. Preserve the complete scene composition, object positions, sizes and silhouettes of all small props. Refine its harsh cartoon outlines and flat fills into polished hand-painted storybook game illustration: delicate colored contours, layered foliage, textured stone, warm soft light, subtle brush texture. Replace upper left wooden pavilion with exactly five-tier pale granite Korean stone pagoda, no wood, stacked decreasing low roof slabs. Preserve foreground red drum, yellow flower pot, picnic basket right, black diamond kite at tree and both red hanging lanterns. Extend any remaining white void or cutaway soil into continuous natural landscape. Output one square illustration, same framing. No text, UI, marks, labels, comparison, people or extra decorative objects.",
+      "sha256": "DF6C6E12868D80BE4D48D0F68C14A8098AD9C2D1206E1CCF079FE84D06E402A8"
+    },
+    {
+      "id": "colorful_festival_3_b",
+      "source": "gpt-edits/colorful_festival_3_a.png",
+      "file": "gpt-edits/colorful_festival_3_b.png",
+      "prompt": "Create an alternate spot-the-difference version of this exact provided finished illustration. Make precisely FIVE localized edits: 1. Add one large cream five-point star painted on the red SIDE of the drum lower left. 2. Remove the RIGHT yellow blossom from the flower pot in front of drum, leave the left blossom and pot. 3. Remove the LEFT of the TWO red hanging lanterns next to tree on right, retain rightmost lantern and pennants. 4. Remove picnic basket HANDLE only. 5. Replace black diamond kite hanging at right with a circular black paper fan at same center, keeping its hanging cord. Preserve all remaining pixels, positions, texture, buildings, landscape, framing and dimensions exactly. No extra objects, outlines, labels, comparison layout, markers or text. One square image.",
+      "sha256": "591B31B758F296E0DF1BD1434989974CC66AA92898E7FAE5A2E08BD8F103B0AF"
+    },
+    {
+      "id": "hall_cutout",
+      "source": "comfy-originals/hall_raw.png",
+      "file": "gpt-edits/hall_cutout.png",
+      "prompt": "Edit this ComfyUI Korean temple hall. Retain the roof and building style, front view. Make polished hand-painted storybook game art, subtle stone and timber textures, delicate colored contours instead of thick black. Isolate the building on true transparent background, including remove all surrounding ground/path/shadow outside the stone foundation. WIDE 2:1 canvas with hall occupying almost entire canvas. Roof fully visible. Modify facade to FOUR large OPEN rectangular dark doorways: two on left and two on right, equally spaced pairs with a wider closed wall in center behind a foreground pagoda. All four openings same size, dark inside, no door panels blocking them. Building body warm wood with cream plaster, slate tile roof. No people animals text decorations.",
+      "sha256": "78AAC83C6C7A39E8856E51A53BF9AFE46A14508B693B83CA6F2221582CDE882B"
+    },
+    {
+      "id": "hall_cutout_fixed",
+      "source": "gpt-edits/hall_cutout.png",
+      "file": "gpt-edits/hall_cutout_fixed.png",
+      "prompt": "Remove ONLY the small stone pagoda standing in the center of this hall. Restore the plain cream plaster wall, bottom wood beam and stone platform behind it. Keep the architecture, roof, all FOUR dark open doorways, image dimensions and building silhouette exactly unchanged. Preserve transparent background. Do not add anything.",
+      "sha256": "03DCD1F61D129B9EC41E17414CBB59391EC15D198753360E98E474B53D017859"
+    },
+    {
+      "id": "moonlight_1_a",
+      "source": "comfy-originals/moonlight_1_raw.png",
+      "file": "gpt-edits/moonlight_1_a.png",
+      "prompt": "Edit this supplied ComfyUI illustration as the actual source. Preserve the complete scene composition, object positions, sizes and silhouettes of all small props. Refine its harsh cartoon outlines and flat fills into polished hand-painted storybook game illustration: delicate colored contours, layered foliage, textured stone, warm soft light, subtle brush texture. Replace ONLY the central tall stone pillar capped with a wooden roof with exactly five-tier pale granite Korean stone pagoda, no wood, stacked decreasing low roof slabs. Preserve crescent moon at top, owl left, lotus flower right, golden lidded jar in foreground center and both golden lanterns. Retain night mood, muted deep teal foliage and warm amber light, scene clearly legible. Extend any remaining white void or cutaway soil into continuous natural landscape. Output one square illustration, same framing. No text, UI, marks, labels, comparison, people or extra decorative objects.",
+      "sha256": "8E7313110CA50EB95741BF2D41B734E6160655F455546670B64E36D967D89512"
+    },
+    {
+      "id": "moonlight_1_a_fixed",
+      "source": "gpt-edits/moonlight_1_a.png",
+      "file": "gpt-edits/moonlight_1_a_fixed.png",
+      "prompt": "Edit ONLY the stone pagoda in the FIRST image. It mistakenly has FOUR roofs. Correct it to FIVE clearly separate sloping stone roof tiers, counting from bottom to top: roof ONE above lowest body, roof TWO, roof THREE, roof FOUR, roof FIVE below finial. SECOND image is a geometry reference for the five-roof tower, not the setting. Keep the existing night lighting and stone color, keep the pagoda inside its current bounding area by compressing tiers vertically slightly. Do not move or change any other element. Retain all animals, moon, flowers, lanterns, walls and background exactly. One complete square first image as output, no inset or collage.",
+      "sha256": "FEF97610E35DC874253B844F31B248F7093F134B10DB83BCFFD015F223B7D429"
+    },
+    {
+      "id": "moonlight_1_b",
+      "source": "gpt-edits/moonlight_1_a_fixed.png",
+      "file": "gpt-edits/moonlight_1_b.png",
+      "prompt": "Create an alternate spot-the-difference version of this exact provided finished illustration. Make precisely FIVE localized edits: 1. Replace crescent moon with a full round moon within same small sky area. 2. Close both owl eyes in a peaceful sleeping expression, same owl position. 3. Remove the entire large lotus FLOWER at right, leave its green stem and restore wall and foliage behind petals. 4. Remove the knob on top of the golden lidded jar in foreground center, lid stays intact. 5. Change the LOWER LEFT round lantern into a square traditional paper lantern of same warm color within the same bounds. Preserve all remaining pixels, positions, texture, buildings, landscape, framing and dimensions exactly. No extra objects, outlines, labels, comparison layout, markers or text. One square image.",
+      "sha256": "07943D8C3B09D33C00486259690D642F09AF1C4B8D2DF5CABA1405897504A389"
+    },
+    {
+      "id": "moonlight_2_a",
+      "source": "comfy-originals/moonlight_2_raw.png",
+      "file": "gpt-edits/moonlight_2_a.png",
+      "prompt": "Edit this supplied ComfyUI illustration as the actual source. Preserve the complete scene composition, object positions, sizes and silhouettes of all small props. Refine its harsh cartoon outlines and flat fills into polished hand-painted storybook game illustration: delicate colored contours, layered foliage, textured stone, warm soft light, subtle brush texture. Replace tall gray stone column in upper middle with exactly five-tier pale granite Korean stone pagoda, no wood, stacked decreasing low roof slabs. Preserve wooden halls, owl left, hanging lantern left, foreground round lantern and lotus right. Extend white space as a continuous garden under deep blue night sky with a small crescent moon at top center, remove floating soil cutaway. This is moonlit evening, muted teal greenery, warm amber lights, still clearly legible. Extend any remaining white void or cutaway soil into continuous natural landscape. Output one square illustration, same framing. No text, UI, marks, labels, comparison, people or extra decorative objects.",
+      "sha256": "11299152F96C33632E0B6F98EC342268E6D86FB4148C45D96259BC456C703DA8"
+    },
+    {
+      "id": "moonlight_2_a_fixed",
+      "source": "gpt-edits/moonlight_2_a.png",
+      "file": "gpt-edits/moonlight_2_a_fixed.png",
+      "prompt": "Edit ONLY the stone pagoda in the FIRST image. It mistakenly has FOUR roofs. Correct it to FIVE clearly separate sloping stone roof tiers, counting from bottom to top: roof ONE above lowest body, roof TWO, roof THREE, roof FOUR, roof FIVE below finial. SECOND image is a geometry reference for the five-roof tower, not the setting. Keep the existing night lighting and stone color, keep the pagoda inside its current bounding area by compressing tiers vertically slightly. Do not move or change any other element. Retain all animals, moon, flowers, lanterns, walls and background exactly. One complete square first image as output, no inset or collage.",
+      "sha256": "1E52B7750230F36EE6981A36539C6FF15B0B703EE8D9E9642BE651550615B354"
+    },
+    {
+      "id": "moonlight_2_b",
+      "source": "gpt-edits/moonlight_2_a_fixed.png",
+      "file": "gpt-edits/moonlight_2_b.png",
+      "prompt": "Create an alternate spot-the-difference version of this exact provided finished illustration. Make precisely FIVE localized edits: 1. Replace crescent moon with a full round moon at same location and similar small size. 2. Close both owl eyes in a sleeping expression. 3. Remove the large pink lotus FLOWER on the RIGHT wall, keep green leaves and restore background. 4. Remove the LEFT hanging lantern entirely including dangling cord, restore background foliage. 5. Change the big ROUND lantern in the LOWER CENTER into a SQUARE paper lantern of same warm color, same size and location. Preserve all remaining pixels, positions, texture, buildings, landscape, framing and dimensions exactly. No extra objects, outlines, labels, comparison layout, markers or text. One square image.",
+      "sha256": "13B5D7E226E0A55A09BA67A17FAEB0DDB568CEF6D11AB6E3FD6C27F23261FE4A"
+    },
+    {
+      "id": "moonlight_3_a",
+      "source": "comfy-originals/moonlight_3_raw.png",
+      "file": "gpt-edits/moonlight_3_a.png",
+      "prompt": "Edit this supplied ComfyUI illustration as the actual source. Preserve the complete scene composition, object positions, sizes and silhouettes of all small props. Refine its harsh cartoon outlines and flat fills into polished hand-painted storybook game illustration: delicate colored contours, layered foliage, textured stone, warm soft light, subtle brush texture. Replace upper left wooden pavilion with exactly five-tier pale granite Korean stone pagoda, no wood, stacked decreasing low roof slabs. Preserve crescent moon, owl on far wall, lantern on left front wall, wooden lantern, two lanterns on right wall, big foreground lotus. Keep night mood but soften vivid cyan leaves to muted deep teal. Clearly legible. Extend any remaining white void or cutaway soil into continuous natural landscape. Output one square illustration, same framing. No text, UI, marks, labels, comparison, people or extra decorative objects.",
+      "sha256": "FE65B1B331DDC2D5B7D552D7EA67ACE5958FDB13B68AECB17629F49406E036E2"
+    },
+    {
+      "id": "moonlight_3_a_fixed",
+      "source": "gpt-edits/moonlight_3_a.png",
+      "file": "gpt-edits/moonlight_3_a_fixed.png",
+      "prompt": "Edit ONLY the stone pagoda in the FIRST image. It mistakenly has FOUR roofs. Correct it to FIVE clearly separate sloping stone roof tiers, counting from bottom to top: roof ONE above lowest body, roof TWO, roof THREE, roof FOUR, roof FIVE below finial. SECOND image is a geometry reference for the five-roof tower, not the setting. Keep the existing night lighting and stone color, keep the pagoda inside its current bounding area by compressing tiers vertically slightly. Do not move or change any other element. Retain all animals, moon, flowers, lanterns, walls and background exactly. One complete square first image as output, no inset or collage.",
+      "sha256": "1B8747208F9F00A6B9AFD037E0C9F692A85CC3F653D38116BBCF94C5315A2405"
+    },
+    {
+      "id": "moonlight_3_b",
+      "source": "gpt-edits/moonlight_3_a_fixed.png",
+      "file": "gpt-edits/moonlight_3_b.png",
+      "prompt": "Create an alternate spot-the-difference version of this exact provided finished illustration. Make precisely FIVE localized edits: 1. Replace crescent moon with a full round moon at same location inside the crescent bounding region. 2. Close both owl eyes, peaceful sleeping expression, retain owl shape. 3. Remove only the LARGE foreground lotus flower on the FRONT wall, restore stone wall underneath. Keep all small lower-right lotus flowers. 4. Remove the entire WOODEN rectangular lantern on the LEFT front wall, retain adjacent round lantern. 5. Replace the LOWER of the two ROUND lanterns on the RIGHT wall with a SQUARE lantern, same warm glow and overall size. Keep upper smaller lantern. Preserve all remaining pixels, positions, texture, buildings, landscape, framing and dimensions exactly. No extra objects, outlines, labels, comparison layout, markers or text. One square image.",
+      "sha256": "AC3E90A8A0F82160F8387457986D82CF2136F1E4607D4B464BB4605CF9B75C4E"
+    },
+    {
+      "id": "motifs_cutout",
+      "source": "comfy-originals/motifs_raw.png",
+      "file": "gpt-edits/motifs_cutout.png",
+      "prompt": "Edit this ComfyUI game object sheet. Keep EXACTLY these six objects and their locations in a 3-column 2-row sheet: golden star, gray puff cloud, laurel medal, daisies grass stones, festive flags, lantern with lotus. Refine into polished hand-painted storybook game art, delicate painted contours, subtle brush texture. Preserve forms and palette, replace the white background with TRUE TRANSPARENCY. Make all objects cleanly separated, each fully inside its own equal rectangular grid cell, no object or shadow crosses to another cell. No text, letters, numbers, frames or drawn grid. Transparent background only, no ambient glow behind objects. Keep image at landscape 3:2 aspect ratio.",
+      "sha256": "E2EBDE3BB6D0EA6FD1F007B99A4280DB060768B4E5799DF105335AE332A5DF03"
+    },
+    {
+      "id": "mouse_animal_friends_sheet",
+      "source": "comfy-originals/mouse_animal_friends_raw.png",
+      "file": "gpt-edits/mouse_animal_friends_sheet.png",
+      "prompt": "Edit this ComfyUI mouse character into a TWO FRAME transparent game sprite sheet. Preserve its exact identity, fur color and accessories. Refine thick cartoon contours to delicate colored contours and soft painted furry texture, cute readable casual game art. Wide horizontal 2:1 canvas, exactly two equal square cells. LEFT cell: this same mouse standing friendly with eyes open, hands near chest. RIGHT cell: same mouse at exact same size and baseline, delighted surprised expression with eyes squeezed shut, arms raised, mouth small open smile. No pain, no injury. Full body with ears and tail intact in each cell. Each character fills about 90 percent of its cell HEIGHT with safe margins. Center both independently. No shadows outside feet, text, divider, grid, icons or background. True transparent background.",
+      "sha256": "3D33951A6FDF0EAC36D006B597DD649080B0D59593D0AF61747615AA6D4D6E33"
+    },
+    {
+      "id": "mouse_colorful_festival_sheet",
+      "source": "comfy-originals/mouse_colorful_festival_raw.png",
+      "file": "gpt-edits/mouse_colorful_festival_sheet.png",
+      "prompt": "Edit this ComfyUI mouse character into a TWO FRAME transparent game sprite sheet. Preserve its exact identity, fur color and accessories. Refine thick cartoon contours to delicate colored contours and soft painted furry texture, cute readable casual game art. Wide horizontal 2:1 canvas, exactly two equal square cells. LEFT cell: this same mouse standing friendly with eyes open, hands near chest. RIGHT cell: same mouse at exact same size and baseline, delighted surprised expression with eyes squeezed shut, arms raised, mouth small open smile. No pain, no injury. Full body with ears and tail intact in each cell. Each character fills about 90 percent of its cell HEIGHT with safe margins. Center both independently. No shadows outside feet, text, divider, grid, icons or background. True transparent background.",
+      "sha256": "5775402423623F801A47C26983C7CDBAC6C14B2F6CF709211ADE907954DE17C9"
+    },
+    {
+      "id": "mouse_moonlight_sheet",
+      "source": "comfy-originals/mouse_moonlight_raw.png",
+      "file": "gpt-edits/mouse_moonlight_sheet.png",
+      "prompt": "Edit this ComfyUI mouse character into a TWO FRAME transparent game sprite sheet. Preserve its exact identity, fur color and accessories. Refine thick cartoon contours to delicate colored contours and soft painted furry texture, cute readable casual game art. Wide horizontal 2:1 canvas, exactly two equal square cells. LEFT cell: this same mouse standing friendly with eyes open, hands near chest. RIGHT cell: same mouse at exact same size and baseline, delighted surprised expression with eyes squeezed shut, arms raised, mouth small open smile. No pain, no injury. Full body with ears and tail intact in each cell. Each character fills about 90 percent of its cell HEIGHT with safe margins. Center both independently. No shadows outside feet, text, divider, grid, icons or background. True transparent background.",
+      "sha256": "C1631A2A193D6202F8725B1D28DCE75E826C2BA6D245EB28D79F574BEAA29393"
+    },
+    {
+      "id": "pagoda_cutout",
+      "source": "comfy-originals/pagoda_raw.png",
+      "file": "gpt-edits/pagoda_cutout.png",
+      "prompt": "Correct this ComfyUI pagoda illustration while retaining it as the source: replace its wooden construction and three levels with a pale warm granite Korean Jeongnimsa FIVE-STORY STONE PAGODA. Exactly FIVE distinct gradually decreasing thin stone roof tiers, one square plain stone body under each roof, a low broad stone base and small simple stone finial. NO wooden pavilion, no stairs, no doors, no railings, no roof tiles. Straight-on front elevation, symmetrical, slight visible top surface of roof slabs, slender tapering silhouette. Polished hand-painted storybook game art, soft light, subtle granite texture, delicate contours. One complete isolated tower on true transparent background, tall 2:3 canvas, centered fills 95 percent height with safe margins, no ground shadow or other objects.",
+      "sha256": "4BAA632CE7E258B2D68C5889D0153F86F6D660848E3D8C54033A5B572D10C866"
+    },
+    {
+      "id": "pagoda_cutout_fixed",
+      "source": "gpt-edits/pagoda_cutout.png",
+      "file": "gpt-edits/pagoda_cutout_fixed.png",
+      "prompt": "Remove ALL the broad beige mist, glow, aura and shadow surrounding the stone tower. This must be a crisp isolated game sprite with truly transparent EMPTY exterior. Keep the tower itself EXACTLY as is, including all five tiers and base, colors, texture, positions, dimensions and full object. Transparency must reach immediately to the outer stone contours with only normal 1-pixel antialiasing. No ground or lighting halo.",
+      "sha256": "5E08A67254F4309F7B25ACF52ECD56F2A760DF1AB2028754F32D0ED19B972FCD"
+    }
+  ]
+}
